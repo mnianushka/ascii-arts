@@ -1,9 +1,11 @@
-# Glowing lotus
+# ASCII Arts
 
-![Glowing lotus](preview.png)
+My collection of art made with text and code.
 
-A neon ASCII lotus glowing on a moonlit lake. The flower curves inward like a bowl while the water ripples and the light twinkles.
+## Gallery
 
-[View it live](https://mnianushka.github.io/ascii-arts/)
+### [Heart of words](https://mnianushka.github.io/ascii-arts/heart-of-words/)
+<img src="heart-of-words/preview.png" width="400" alt="Heart of words">
 
-Drag to tilt, tap or press Space to pause, and press R to reset.
+### [Glowing lotus](https://mnianushka.github.io/ascii-arts/glowing-lotus/)
+<img src="glowing-lotus/preview.png" width="400" alt="Glowing lotus">
